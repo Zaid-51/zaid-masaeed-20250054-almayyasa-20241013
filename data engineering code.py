@@ -215,7 +215,7 @@ df_clean = df[
 ]
 
 df_clean.boxplot(column="gdp_per_capita", by="continents", figsize=(10, 6))
-plt.title("GDP per Capita Distribution by Continent")
+plt.title("GDP per Capita Distribution by Continent (outliers removed)")
 plt.suptitle("")
 plt.xlabel("Continent")
 plt.ylabel("GDP per Capita $")
