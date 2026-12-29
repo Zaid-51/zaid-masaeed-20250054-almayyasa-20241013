@@ -242,4 +242,4 @@ print("cleaned rest countries data ")
 print(" ")
 print(CountriesDf)
 
-#CountriesDf.to_csv("countries_clean2.csv", index=False)
+CountriesDf.to_csv("countries_clean2.csv", index=False)
