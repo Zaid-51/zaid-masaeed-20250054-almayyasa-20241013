@@ -1,0 +1,251 @@
+names.common,languages,currencies,continents,population,borders,area.kilometers,codes.alpha_3,densityPopulation,populationShare,borderNum,languageNum,populationVsAvg,continent
+Abkhazia,"['Abkhaz', 'Russian']","[{'code': 'RUB', 'name': 'Russian ruble', 'symbol': '₽'}]",['Asia'],244236.0,"['GEO', 'RUS']",8665.0,,28.1865,0.00303,2,2,0.00757,Asia
+Afghanistan,"['Dari', 'Pashto', 'Turkmen']","[{'code': 'AFN', 'name': 'Afghan afghani', 'symbol': '؋'}]",['Asia'],43844000.0,"['IRN', 'PAK', 'TKM', 'UZB', 'TJK', 'CHN']",652230.0,AFG,67.22169,0.54393,6,3,1.35982,Asia
+Albania,['Albanian'],"[{'code': 'ALL', 'name': 'Albanian lek', 'symbol': 'L'}]",['Europe'],2335930.0,"['MNE', 'GRC', 'MKD', 'UNK']",28748.0,ALB,81.25539,0.02898,4,1,0.07245,Europe
+Algeria,['Arabic'],"[{'code': 'DZD', 'name': 'Algerian dinar', 'symbol': 'د.ج'}]",['Africa'],47400000.0,"['TUN', 'LBY', 'NER', 'ESH', 'MRT', 'MLI', 'MAR']",2381741.0,DZA,19.90141,0.58804,7,1,1.47011,Africa
+American Samoa,"['English', 'Samoan']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],43268.0,[],199.0,ASM,217.42714,0.00054,0,2,0.00134,Oceania
+Andorra,['Catalan'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],90271.0,"['FRA', 'ESP']",468.0,AND,192.88675,0.00112,2,1,0.0028,Europe
+Angola,['Portuguese'],"[{'code': 'AOA', 'name': 'Angolan kwanza', 'symbol': 'Kz'}]",['Africa'],38778554.0,"['COG', 'COD', 'ZMB', 'NAM']",1246700.0,AGO,31.10496,0.48109,4,1,1.20272,Africa
+Anguilla,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],16010.0,[],91.0,AIA,175.93407,0.0002,0,1,0.0005,North America
+Antarctica,[],[],['Antarctica'],1300.0,[],14000000.0,ATA,9e-05,2e-05,0,0,4e-05,Antarctica
+Antigua and Barbuda,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],106365.0,[],442.0,ATG,240.6448,0.00132,0,1,0.0033,North America
+Argentina,"['Guarani', 'Spanish']","[{'code': 'ARS', 'name': 'Argentine peso', 'symbol': '$'}]",['South America'],46466688.0,"['BOL', 'BRA', 'CHL', 'PRY', 'URY']",2780400.0,ARG,16.71223,0.57647,5,2,1.44117,South America
+Armenia,['Armenian'],"[{'code': 'AMD', 'name': 'Armenian dram', 'symbol': '֏'}]",['Asia'],3103900.0,"['AZE', 'GEO', 'IRN', 'TUR']",29743.0,ARM,104.35733,0.03851,4,1,0.09627,Asia
+Aruba,"['Dutch', 'Papiamento']","[{'code': 'AWG', 'name': 'Aruban florin', 'symbol': 'ƒ'}]",['North America'],110625.0,[],180.0,ABW,614.58333,0.00137,0,2,0.00343,North America
+Australia,['English'],"[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}]",['Oceania'],27990860.0,[],7692024.0,AUS,3.63895,0.34725,0,1,0.86814,Oceania
+Austria,['German'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],9228795.0,"['CZE', 'DEU', 'HUN', 'ITA', 'LIE', 'SVK', 'SVN', 'CHE']",83871.0,AUT,110.03559,0.11449,8,1,0.28623,Europe
+Azerbaijan,['Azerbaijani'],"[{'code': 'AZN', 'name': 'Azerbaijani manat', 'symbol': '₼'}]","['Europe', 'Asia']",10273450.0,"['ARM', 'GEO', 'IRN', 'RUS', 'TUR']",86600.0,AZE,118.63106,0.12745,5,1,0.31863,Europe
+Bahamas,['English'],"[{'code': 'BSD', 'name': 'Bahamian dollar', 'symbol': '$'}, {'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],398165.0,[],13943.0,BHS,28.55662,0.00494,0,1,0.01235,North America
+Bahrain,['Arabic'],"[{'code': 'BHD', 'name': 'Bahraini dinar', 'symbol': '.د.ب'}]",['Asia'],1603260.0,[],765.0,BHR,2095.76471,0.01989,0,1,0.04973,Asia
+Bangladesh,['Bengali'],"[{'code': 'BDT', 'name': 'Bangladeshi taka', 'symbol': '৳'}]",['Asia'],169828911.0,"['MMR', 'IND']",147570.0,BGD,1150.83629,2.1069,2,1,5.26725,Asia
+Barbados,['English'],"[{'code': 'BBD', 'name': 'Barbadian dollar', 'symbol': '$'}]",['North America'],261692.0,[],430.0,BRB,608.58605,0.00325,0,1,0.00812,North America
+Belarus,"['Belarusian', 'Russian']","[{'code': 'BYN', 'name': 'Belarusian ruble', 'symbol': 'Br'}]",['Europe'],9056080.0,"['LVA', 'LTU', 'POL', 'RUS', 'UKR']",207600.0,BLR,43.62274,0.11235,5,2,0.28087,Europe
+Belgium,"['German', 'French', 'Dutch']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],11956868.0,"['FRA', 'DEU', 'LUX', 'NLD']",30528.0,BEL,391.66889,0.14834,4,3,0.37084,Europe
+Belize,"['Belize Kriol', 'English', 'Spanish']","[{'code': 'BZD', 'name': 'Belize dollar', 'symbol': '$'}]",['North America'],418982.0,"['GTM', 'MEX']",22966.0,BLZ,18.24358,0.0052,2,3,0.01299,North America
+Benin,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],13551992.0,"['BFA', 'NER', 'NGA', 'TGO']",112622.0,BEN,120.33166,0.16813,4,1,0.42032,Africa
+Bermuda,['English'],"[{'code': 'BMD', 'name': 'Bermudian dollar', 'symbol': '$'}]",['North America'],64055.0,[],54.0,BMU,1186.2037,0.00079,0,1,0.00199,North America
+Bhutan,['Dzongkha'],"[{'code': 'BTN', 'name': 'Bhutanese ngultrum', 'symbol': 'Nu.'}, {'code': 'INR', 'name': 'Indian rupee', 'symbol': '₹'}]",['Asia'],790718.0,"['CHN', 'IND']",38394.0,BTN,20.59483,0.00981,2,1,0.02452,Asia
+Bolivia,"['Aymara', 'Guarani', 'Quechua', 'Spanish']","[{'code': 'BOB', 'name': 'Bolivian boliviano', 'symbol': 'Bs.'}]",['South America'],11365333.0,"['ARG', 'BRA', 'CHL', 'PRY', 'PER']",1098581.0,BOL,10.34547,0.141,5,4,0.3525,South America
+Bosnia and Herzegovina,"['Bosnian', 'Croatian', 'Serbian']","[{'code': 'BAM', 'name': 'Bosnia and Herzegovina convertible mark', 'symbol': 'KM'}]",['Europe'],3402000.0,"['HRV', 'MNE', 'SRB']",51209.0,BIH,66.43363,0.04221,3,3,0.10551,Europe
+Botswana,"['English', 'Tswana']","[{'code': 'BWP', 'name': 'Botswana pula', 'symbol': 'P'}]",['Africa'],2515633.0,"['NAM', 'ZAF', 'ZMB', 'ZWE']",582000.0,BWA,4.32239,0.03121,4,2,0.07802,Africa
+Bouvet Island,['Norwegian'],[],['Antarctica'],0.0,[],49.0,BVT,0.0,0.0,0,1,0.0,Antarctica
+Brazil,['Portuguese'],"[{'code': 'BRL', 'name': 'Brazilian real', 'symbol': 'R$'}]",['South America'],214211951.0,"['ARG', 'BOL', 'COL', 'GUF', 'GUY', 'PRY', 'PER', 'SUR', 'URY', 'VEN']",8515767.0,BRA,25.15475,2.65752,10,1,6.64379,South America
+British Indian Ocean Territory,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Asia'],2000.0,[],60.0,IOT,33.33333,2e-05,0,1,6e-05,Asia
+British Virgin Islands,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],38984.0,[],151.0,VGB,258.17219,0.00048,0,1,0.00121,North America
+Brunei,['Malay'],"[{'code': 'BND', 'name': 'Brunei dollar', 'symbol': '$'}, {'code': 'SGD', 'name': 'Singapore dollar', 'symbol': '$'}]",['Asia'],458600.0,['MYS'],5765.0,BRN,79.549,0.00569,1,1,0.01422,Asia
+Bulgaria,['Bulgarian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],6423207.0,"['GRC', 'MKD', 'ROU', 'SRB', 'TUR']",110879.0,BGR,57.92988,0.07969,5,1,0.19922,Europe
+Burkina Faso,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],22489126.0,"['BEN', 'CIV', 'GHA', 'MLI', 'NER', 'TGO']",272967.0,BFA,82.38771,0.279,6,1,0.6975,Africa
+Burundi,"['French', 'Rundi']","[{'code': 'BIF', 'name': 'Burundian franc', 'symbol': 'Fr'}]",['Africa'],12332788.0,"['COD', 'RWA', 'TZA']",27834.0,BDI,443.08357,0.153,3,2,0.3825,Africa
+Cabo Verde,['Portuguese'],"[{'code': 'CVE', 'name': 'Cape Verdean escudo', 'symbol': 'Esc'}]",['Africa'],491233.0,[],4033.0,CPV,121.80337,0.00609,0,1,0.01524,Africa
+Cambodia,['Khmer'],"[{'code': 'KHR', 'name': 'Cambodian riel', 'symbol': '៛'}, {'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Asia'],17816143.0,"['LAO', 'THA', 'VNM']",181035.0,KHM,98.4127,0.22103,3,1,0.55257,Asia
+Cameroon,"['English', 'French']","[{'code': 'XAF', 'name': 'Central African CFA franc', 'symbol': 'Fr'}]",['Africa'],29442327.0,"['CAF', 'TCD', 'COG', 'GNQ', 'GAB', 'NGA']",475442.0,CMR,61.92622,0.36526,6,2,0.91315,Africa
+Canada,"['English', 'French']","[{'code': 'CAD', 'name': 'Canadian dollar', 'symbol': '$'}]",['North America'],41859936.0,['USA'],9984670.0,CAN,4.19242,0.51931,1,2,1.29829,North America
+Caribbean Netherlands,"['English', 'Dutch', 'Papiamento']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],31980.0,[],328.0,BES,97.5,0.0004,0,3,0.00099,North America
+Cayman Islands,['English'],"[{'code': 'KYD', 'name': 'Cayman Islands dollar', 'symbol': '$'}]",['North America'],90577.0,[],264.0,CYM,343.0947,0.00112,0,1,0.00281,North America
+Central African Republic,"['French', 'Sango']","[{'code': 'XAF', 'name': 'Central African CFA franc', 'symbol': 'Fr'}]",['Africa'],5513282.0,"['CMR', 'TCD', 'COD', 'COG', 'SSD', 'SDN']",622984.0,CAF,8.8498,0.0684,6,2,0.17099,Africa
+Chad,"['Arabic', 'French']","[{'code': 'XAF', 'name': 'Central African CFA franc', 'symbol': 'Fr'}]",['Africa'],20031602.0,"['CMR', 'CAF', 'LBY', 'NER', 'NGA', 'SDN']",1284000.0,TCD,15.60094,0.24851,6,2,0.62128,Africa
+Chile,['Spanish'],"[{'code': 'CLP', 'name': 'Chilean peso', 'symbol': '$'}]",['South America'],20150948.0,"['ARG', 'BOL', 'PER']",756102.0,CHL,26.6511,0.24999,3,1,0.62498,South America
+China,['Chinese'],"[{'code': 'CNY', 'name': 'Chinese yuan', 'symbol': '¥'}]",['Asia'],1404890000.0,"['AFG', 'BTN', 'MMR', 'HKG', 'IND', 'KAZ', 'NPL', 'PRK', 'KGZ', 'LAO', 'MAC', 'MNG', 'PAK', 'RUS', 'TJK', 'VNM']",9706961.0,CHN,144.73016,17.42908,16,1,43.5727,Asia
+Christmas Island,['English'],"[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}]",['Asia'],1692.0,[],135.0,CXR,12.53333,2e-05,0,1,5e-05,Asia
+Cocos (Keeling) Islands,['English'],"[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}]",['Asia'],593.0,[],14.0,CCK,42.35714,1e-05,0,1,2e-05,Asia
+Colombia,['Spanish'],"[{'code': 'COP', 'name': 'Colombian peso', 'symbol': '$'}]",['South America'],53399171.0,"['BRA', 'ECU', 'PAN', 'PER', 'VEN']",1141748.0,COL,46.76966,0.66247,5,1,1.65618,South America
+Comoros,"['Arabic', 'French', 'Ngazidja Comorian']","[{'code': 'KMF', 'name': 'Comorian franc', 'symbol': 'Fr'}]",['Africa'],944388.0,[],1862.0,COM,507.19012,0.01172,0,3,0.02929,Africa
+Congo,"['French', 'Kongo', 'Lingala']","[{'code': 'XAF', 'name': 'Central African CFA franc', 'symbol': 'Fr'}]",['Africa'],6332961.0,"['AGO', 'CMR', 'CAF', 'COD', 'GAB']",342000.0,COG,18.51743,0.07857,5,3,0.19642,Africa
+Cook Islands,"['English', 'Cook Islands Maori']","[{'code': 'CKD', 'name': 'Cook Islands dollar', 'symbol': '$'}, {'code': 'NZD', 'name': 'New Zealand dollar', 'symbol': '$'}]",['Oceania'],15040.0,[],236.0,COK,63.72881,0.00019,0,2,0.00047,Oceania
+Costa Rica,['Spanish'],"[{'code': 'CRC', 'name': 'Costa Rican colón', 'symbol': '₡'}]",['North America'],5160700.0,"['NIC', 'PAN']",51100.0,CRI,100.99217,0.06402,2,1,0.16006,North America
+Croatia,['Croatian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],3874993.0,"['BIH', 'HUN', 'MNE', 'SRB', 'SVN']",56594.0,HRV,68.47003,0.04807,5,1,0.12018,Europe
+Cuba,['Spanish'],"[{'code': 'CUP', 'name': 'Cuban peso', 'symbol': '$'}]",['North America'],9434593.0,[],109884.0,CUB,85.85957,0.11705,0,1,0.29261,North America
+Curaçao,"['English', 'Dutch', 'Papiamento']","[{'code': 'XCG', 'name': 'Caribbean guilder', 'symbol': 'Cg'}]",['North America'],155826.0,[],444.0,CUW,350.95946,0.00193,0,3,0.00483,North America
+Cyprus,"['Greek', 'Turkish']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],996600.0,[],9251.0,CYP,107.72889,0.01236,0,2,0.03091,Europe
+Czechia,"['Czech', 'Slovak']","[{'code': 'CZK', 'name': 'Czech koruna', 'symbol': 'Kč'}]",['Europe'],10901776.0,"['AUT', 'DEU', 'POL', 'SVK']",78865.0,CZE,138.23339,0.13525,4,2,0.33812,Europe
+DRC,"['French', 'Kongo', 'Lingala', 'Luba-Lulua', 'Swahili']","[{'code': 'CDF', 'name': 'Congolese franc', 'symbol': 'FC'}]",['Africa'],116452000.0,"['AGO', 'BDI', 'CAF', 'COG', 'RWA', 'SSD', 'TZA', 'UGA', 'ZMB']",2344858.0,COD,49.66271,1.4447,9,5,3.61176,Africa
+Denmark,['Danish'],"[{'code': 'DKK', 'name': 'Danish krone', 'symbol': 'kr'}]",['Europe'],6047010.0,['DEU'],43094.0,DNK,140.32139,0.07502,1,1,0.18755,Europe
+Djibouti,"['Arabic', 'French']","[{'code': 'DJF', 'name': 'Djiboutian franc', 'symbol': 'Fr'}]",['Africa'],1066809.0,"['ERI', 'ETH', 'SOM']",23200.0,DJI,45.98315,0.01323,3,2,0.03309,Africa
+Dominica,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],65375.0,[],751.0,DMA,87.0506,0.00081,0,1,0.00203,North America
+Dominican Republic,['Spanish'],"[{'code': 'DOP', 'name': 'Dominican peso', 'symbol': '$'}]",['North America'],11532151.0,['HTI'],48671.0,DOM,236.94091,0.14307,1,1,0.35767,North America
+Ecuador,['Spanish'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['South America'],18135478.0,"['COL', 'PER']",276841.0,ECU,65.50864,0.22499,2,1,0.56247,South America
+Egypt,['Arabic'],"[{'code': 'EGP', 'name': 'Egyptian pound', 'symbol': 'ج.م'}]",['Africa'],108613296.0,"['ISR', 'LBY', 'PSE', 'SDN']",1002450.0,EGY,108.34784,1.34746,4,1,3.36864,Africa
+El Salvador,['Spanish'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],6029976.0,"['GTM', 'HND']",21041.0,SLV,286.5822,0.07481,2,1,0.18702,North America
+Equatorial Guinea,"['French', 'Portuguese', 'Spanish']","[{'code': 'XAF', 'name': 'Central African CFA franc', 'symbol': 'Fr'}]",['Africa'],1795834.0,"['CMR', 'GAB']",28051.0,GNQ,64.02032,0.02228,2,3,0.0557,Africa
+Eritrea,"['Arabic', 'English', 'Tigrinya']","[{'code': 'ERN', 'name': 'Eritrean nakfa', 'symbol': 'Nfk'}]",['Africa'],3682669.0,"['DJI', 'ETH', 'SDN']",117600.0,ERI,31.31521,0.04569,3,3,0.11422,Africa
+Estonia,['Estonian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],1360745.0,"['LVA', 'RUS']",45227.0,EST,30.08701,0.01688,2,1,0.0422,Europe
+Eswatini,"['English', 'Swazi']","[{'code': 'SZL', 'name': 'Swazi lilangeni', 'symbol': 'L'}, {'code': 'ZAR', 'name': 'South African rand', 'symbol': 'R'}]",['Africa'],1235549.0,"['MOZ', 'ZAF']",17364.0,SWZ,71.15578,0.01533,2,2,0.03832,Africa
+Ethiopia,['Amharic'],"[{'code': 'ETB', 'name': 'Ethiopian birr', 'symbol': 'Br'}]",['Africa'],111652998.0,"['DJI', 'ERI', 'KEN', 'SOM', 'SSD', 'SDN']",1104300.0,ETH,101.10749,1.38517,6,1,3.46292,Africa
+Falkland Islands,['English'],"[{'code': 'FKP', 'name': 'Falkland Islands pound', 'symbol': '£'}]",['South America'],3662.0,[],12173.0,FLK,0.30083,5e-05,0,1,0.00011,South America
+Faroe Islands,"['Danish', 'Faroese']","[{'code': 'DKK', 'name': 'Danish krone', 'symbol': 'kr'}, {'code': 'FOK', 'name': 'Faroese króna', 'symbol': 'kr'}]",['Europe'],55466.0,[],1393.0,FRO,39.81766,0.00069,0,2,0.00172,Europe
+Fiji,"['English', 'Fijian', 'Fiji Hindi']","[{'code': 'FJD', 'name': 'Fijian dollar', 'symbol': '$'}]",['Oceania'],902623.0,[],18272.0,FJI,49.39924,0.0112,0,3,0.02799,Oceania
+Finland,"['Finnish', 'Swedish']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],5664457.0,"['NOR', 'SWE', 'RUS']",338424.0,FIN,16.73775,0.07027,3,2,0.17568,Europe
+France,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],69081996.0,"['AND', 'BEL', 'DEU', 'ITA', 'LUX', 'MCO', 'ESP', 'CHE']",551695.0,FRA,125.21773,0.85703,8,1,2.14258,Europe
+French Guiana,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['South America'],254541.0,"['BRA', 'SUR']",83534.0,GUF,3.04715,0.00316,2,1,0.00789,South America
+French Polynesia,['French'],"[{'code': 'XPF', 'name': 'CFP franc', 'symbol': '₣'}]",['Oceania'],278786.0,[],4167.0,PYF,66.90329,0.00346,0,1,0.00865,Oceania
+French Southern and Antarctic Lands,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Antarctica'],400.0,[],7747.0,ATF,0.05163,0.0,0,1,1e-05,Antarctica
+Gabon,['French'],"[{'code': 'XAF', 'name': 'Central African CFA franc', 'symbol': 'Fr'}]",['Africa'],2469296.0,"['CMR', 'COG', 'GNQ']",267668.0,GAB,9.22522,0.03063,3,1,0.07659,Africa
+Gambia,['English'],"[{'code': 'GMD', 'name': 'Gambian dalasi', 'symbol': 'D'}]",['Africa'],2422712.0,['SEN'],10689.0,GMB,226.65469,0.03006,1,1,0.07514,Africa
+Georgia,['Georgian'],"[{'code': 'GEL', 'name': 'Georgian lari', 'symbol': '₾'}]",['Asia'],3657000.0,"['ARM', 'AZE', 'RUS', 'TUR']",69700.0,GEO,52.46772,0.04537,4,1,0.11342,Asia
+Germany,['German'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],83298787.0,"['AUT', 'BEL', 'CZE', 'DNK', 'FRA', 'LUX', 'NLD', 'POL', 'CHE']",357114.0,DEU,233.25545,1.03341,9,1,2.58351,Europe
+Ghana,['English'],"[{'code': 'GHS', 'name': 'Ghanaian cedi', 'symbol': '₵'}]",['Africa'],34378768.0,"['BFA', 'CIV', 'TGO']",238533.0,GHA,144.12584,0.4265,3,1,1.06626,Africa
+Gibraltar,['English'],"[{'code': 'GIP', 'name': 'Gibraltar pound', 'symbol': '£'}]",['Europe'],38196.0,['ESP'],6.0,GIB,6366.0,0.00047,1,1,0.00118,Europe
+Greece,['Greek'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],10366742.0,"['ALB', 'BGR', 'TUR', 'MKD']",131990.0,GRC,78.54187,0.12861,4,1,0.32152,Europe
+Greenland,['Greenlandic'],"[{'code': 'DKK', 'name': 'Danish krone', 'symbol': 'kr'}]",['North America'],56853.0,[],2166086.0,GRL,0.02625,0.00071,0,1,0.00176,North America
+Grenada,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],109021.0,[],344.0,GRD,316.92151,0.00135,0,1,0.00338,North America
+Guadeloupe,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['North America'],378561.0,[],1628.0,GLP,232.53133,0.0047,0,1,0.01174,North America
+Guam,"['Chamorro', 'English', 'Spanish']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],153836.0,[],549.0,GUM,280.21129,0.00191,0,3,0.00477,Oceania
+Guatemala,['Spanish'],"[{'code': 'GTQ', 'name': 'Guatemalan quetzal', 'symbol': 'Q'}]",['North America'],18406359.0,"['BLZ', 'SLV', 'HND', 'MEX']",108889.0,GTM,169.03782,0.22835,4,1,0.57087,North America
+Guernsey,"['English', 'French', 'Norman']","[{'code': 'GBP', 'name': 'British pound', 'symbol': '£'}, {'code': 'GGP', 'name': 'Guernsey pound', 'symbol': '£'}]",['Europe'],64781.0,[],78.0,GGY,830.52564,0.0008,0,3,0.00201,Europe
+Guinea,['French'],"[{'code': 'GNF', 'name': 'Guinean franc', 'symbol': 'Fr'}]",['Africa'],17521167.0,"['CIV', 'GNB', 'LBR', 'MLI', 'SEN', 'SLE']",245857.0,GIN,71.26568,0.21737,6,1,0.54342,Africa
+Guinea-Bissau,"['Portuguese', 'Upper Guinea Crioulo']","[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],1890252.0,"['GIN', 'SEN']",36125.0,GNB,52.32531,0.02345,2,2,0.05863,Africa
+Guyana,['English'],"[{'code': 'GYD', 'name': 'Guyanese dollar', 'symbol': '$'}]",['South America'],956044.0,"['BRA', 'SUR', 'VEN']",214969.0,GUY,4.44736,0.01186,3,1,0.02965,South America
+Haiti,"['French', 'Haitian Creole']","[{'code': 'HTG', 'name': 'Haitian gourde', 'symbol': 'G'}]",['North America'],11867032.0,['DOM'],27750.0,HTI,427.64079,0.14722,1,2,0.36806,North America
+Heard Island and McDonald Islands,['English'],[],['Antarctica'],0.0,[],412.0,HMD,0.0,0.0,0,1,0.0,Antarctica
+Honduras,['Spanish'],"[{'code': 'HNL', 'name': 'Honduran lempira', 'symbol': 'L'}]",['North America'],10186738.0,"['GTM', 'SLV', 'NIC']",112492.0,HND,90.55522,0.12638,3,1,0.31594,North America
+Hong Kong,"['English', 'Chinese']","[{'code': 'HKD', 'name': 'Hong Kong dollar', 'symbol': '$'}]",['Asia'],7498100.0,['CHN'],1104.0,HKG,6791.75725,0.09302,1,2,0.23255,Asia
+Hungary,['Hungarian'],"[{'code': 'HUF', 'name': 'Hungarian forint', 'symbol': 'Ft'}]",['Europe'],9488428.0,"['AUT', 'HRV', 'ROU', 'SRB', 'SVK', 'SVN', 'UKR']",93028.0,HUN,101.9954,0.11771,7,1,0.29428,Europe
+Iceland,['Icelandic'],"[{'code': 'ISK', 'name': 'Icelandic króna', 'symbol': 'kr'}]",['Europe'],397710.0,[],103000.0,ISL,3.86126,0.00493,0,1,0.01233,Europe
+India,"['English', 'Hindi', 'Tamil']","[{'code': 'INR', 'name': 'Indian rupee', 'symbol': '₹'}]",['Asia'],1429404000.0,"['BGD', 'BTN', 'MMR', 'CHN', 'NPL', 'PAK']",3287590.0,IND,434.78779,17.7332,6,3,44.333,Asia
+Indonesia,['Indonesian'],"[{'code': 'IDR', 'name': 'Indonesian rupiah', 'symbol': 'Rp'}]",['Asia'],290125073.0,"['TLS', 'MYS', 'PNG']",1904569.0,IDN,152.33109,3.59929,3,1,8.99824,Asia
+Iran,['Persian'],"[{'code': 'IRR', 'name': 'Iranian rial', 'symbol': '﷼'}]",['Asia'],87134000.0,"['AFG', 'ARM', 'AZE', 'IRQ', 'PAK', 'TUR', 'TKM']",1648195.0,IRN,52.86632,1.08099,7,1,2.70246,Asia
+Iraq,"['Arabic', 'Aramaic', 'Central Kurdish']","[{'code': 'IQD', 'name': 'Iraqi dinar', 'symbol': 'ع.د'}]",['Asia'],46118793.0,"['IRN', 'JOR', 'KWT', 'SAU', 'SYR', 'TUR']",438317.0,IRQ,105.2179,0.57215,6,3,1.43038,Asia
+Ireland,"['English', 'Irish']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],5525600.0,['GBR'],70273.0,IRL,78.63048,0.06855,1,2,0.17138,Europe
+Isle of Man,"['English', 'Manx']","[{'code': 'GBP', 'name': 'British pound', 'symbol': '£'}, {'code': 'IMP', 'name': 'Manx pound', 'symbol': '£'}]",['Europe'],84975.0,[],572.0,IMN,148.55769,0.00105,0,2,0.00264,Europe
+Italy,"['Italian', 'Catalan']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],58946570.0,"['AUT', 'FRA', 'SMR', 'SVN', 'CHE', 'VAT']",301336.0,ITA,195.61742,0.73129,6,2,1.82823,Europe
+Ivory Coast,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],33293101.0,"['BFA', 'GHA', 'GIN', 'LBR', 'MLI']",322463.0,CIV,103.24627,0.41303,5,1,1.03259,Africa
+Jamaica,"['English', 'Jamaican Patois']","[{'code': 'JMD', 'name': 'Jamaican dollar', 'symbol': '$'}]",['North America'],2774538.0,[],10991.0,JAM,252.43727,0.03442,0,2,0.08605,North America
+Japan,['Japanese'],"[{'code': 'JPY', 'name': 'Japanese yen', 'symbol': '¥'}]",['Asia'],122430000.0,[],377930.0,JPN,323.94888,1.51887,0,1,3.79717,Asia
+Jersey,"['English', 'French', 'Norman']","[{'code': 'GBP', 'name': 'British pound', 'symbol': '£'}, {'code': 'JEP', 'name': 'Jersey pound', 'symbol': '£'}]",['Europe'],104540.0,[],116.0,JEY,901.2069,0.0013,0,3,0.00324,Europe
+Jordan,['Arabic'],"[{'code': 'JOD', 'name': 'Jordanian dinar', 'symbol': 'د.ا'}]",['Asia'],11937000.0,"['IRQ', 'ISR', 'PSE', 'SAU', 'SYR']",89342.0,JOR,133.61017,0.14809,5,1,0.37023,Asia
+Kazakhstan,"['Kazakh', 'Russian']","[{'code': 'KZT', 'name': 'Kazakhstani tenge', 'symbol': '₸'}]",['Asia'],20633529.0,"['CHN', 'KGZ', 'RUS', 'TKM', 'UZB']",2724900.0,KAZ,7.57222,0.25598,5,2,0.63995,Asia
+Kenya,"['English', 'Swahili']","[{'code': 'KES', 'name': 'Kenyan shilling', 'symbol': 'Sh'}]",['Africa'],54227015.0,"['ETH', 'SOM', 'SSD', 'TZA', 'UGA']",580367.0,KEN,93.43573,0.67274,5,2,1.68185,Africa
+Kiribati,"['English', 'Gilbertese']","[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}, {'code': 'KID', 'name': 'Kiribati dollar', 'symbol': '$'}]",['Oceania'],120740.0,[],811.0,KIR,148.87793,0.0015,0,2,0.00374,Oceania
+Kosovo,"['Albanian', 'Serbian']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],1582322.0,"['ALB', 'MKD', 'MNE', 'SRB']",10908.0,UNK,145.06069,0.01963,4,2,0.04908,Europe
+Kuwait,['Arabic'],"[{'code': 'KWD', 'name': 'Kuwaiti dinar', 'symbol': 'د.ك'}]",['Asia'],4691416.0,"['IRQ', 'SAU']",17818.0,KWT,263.29644,0.0582,2,1,0.1455,Asia
+Kyrgyzstan,"['Kyrgyz', 'Russian']","[{'code': 'KGS', 'name': 'Kyrgyzstani som', 'symbol': 'с'}]",['Asia'],7404300.0,"['CHN', 'KAZ', 'TJK', 'UZB']",199951.0,KGZ,37.03057,0.09186,4,2,0.22964,Asia
+Laos,['Lao'],"[{'code': 'LAK', 'name': 'Lao kip', 'symbol': '₭'}]",['Asia'],7745000.0,"['MMR', 'KHM', 'CHN', 'THA', 'VNM']",236800.0,LAO,32.70693,0.09608,5,1,0.24021,Asia
+Latvia,['Latvian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],1828600.0,"['BLR', 'EST', 'LTU', 'RUS']",64559.0,LVA,28.32448,0.02269,4,1,0.05671,Europe
+Lebanon,"['Arabic', 'French']","[{'code': 'LBP', 'name': 'Lebanese pound', 'symbol': 'ل.ل'}]",['Asia'],5897467.0,"['ISR', 'SYR']",10452.0,LBN,564.24292,0.07316,2,2,0.18291,Asia
+Lesotho,"['English', 'Sotho']","[{'code': 'LSL', 'name': 'Lesotho loti', 'symbol': 'L'}, {'code': 'ZAR', 'name': 'South African rand', 'symbol': 'R'}]",['Africa'],2116427.0,['ZAF'],30355.0,LSO,69.72252,0.02626,1,2,0.06564,Africa
+Liberia,['English'],"[{'code': 'LRD', 'name': 'Liberian dollar', 'symbol': '$'}]",['Africa'],5248621.0,"['GIN', 'CIV', 'SLE']",111369.0,LBR,47.1282,0.06511,3,1,0.16279,Africa
+Libya,['Arabic'],"[{'code': 'LYD', 'name': 'Libyan dinar', 'symbol': 'ل.د'}]",['Africa'],9328631.0,"['DZA', 'TCD', 'EGY', 'NER', 'SDN', 'TUN']",1759540.0,LBY,5.30174,0.11573,6,1,0.28933,Africa
+Liechtenstein,['German'],"[{'code': 'CHF', 'name': 'Swiss franc', 'symbol': 'Fr'}]",['Europe'],41458.0,"['AUT', 'CHE']",160.0,LIE,259.1125,0.00051,2,1,0.00129,Europe
+Lithuania,['Lithuanian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],2890874.0,"['BLR', 'LVA', 'POL', 'RUS']",65300.0,LTU,44.27066,0.03586,4,1,0.08966,Europe
+Luxembourg,"['German', 'French', 'Luxembourgish']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],690959.0,"['BEL', 'FRA', 'DEU']",2586.0,LUX,267.19219,0.00857,3,3,0.02143,Europe
+Macau,"['Portuguese', 'Chinese']","[{'code': 'MOP', 'name': 'Macanese pataca', 'symbol': 'P'}]",['Asia'],688000.0,['CHN'],30.0,MAC,22933.33333,0.00854,1,2,0.02134,Asia
+Madagascar,"['French', 'Malagasy']","[{'code': 'MGA', 'name': 'Malagasy ariary', 'symbol': 'Ar'}]",['Africa'],32658977.0,[],587041.0,MDG,55.63321,0.40517,0,2,1.01292,Africa
+Malawi,"['English', 'Chichewa']","[{'code': 'MWK', 'name': 'Malawian kwacha', 'symbol': 'MK'}]",['Africa'],21201635.0,"['MOZ', 'TZA', 'ZMB']",118484.0,MWI,178.94091,0.26303,3,2,0.65757,Africa
+Malaysia,"['English', 'Malay']","[{'code': 'MYR', 'name': 'Malaysian ringgit', 'symbol': 'RM'}]",['Asia'],34389400.0,"['BRN', 'IDN', 'THA']",330803.0,MYS,103.95734,0.42664,3,2,1.06659,Asia
+Maldives,['Divehi'],"[{'code': 'MVR', 'name': 'Maldivian rufiyaa', 'symbol': '.ރ'}]",['Asia'],515132.0,[],300.0,MDV,1717.10667,0.00639,0,1,0.01598,Asia
+Mali,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],23929000.0,"['DZA', 'BFA', 'GIN', 'CIV', 'MRT', 'NER', 'SEN']",1240192.0,MLI,19.29459,0.29686,7,1,0.74216,Africa
+Malta,"['English', 'Maltese']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],588254.0,[],316.0,MLT,1861.56329,0.0073,0,2,0.01824,Europe
+Marshall Islands,"['English', 'Marshallese']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],37548.0,[],181.0,MHL,207.44751,0.00047,0,2,0.00116,Oceania
+Martinique,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['North America'],349925.0,[],1128.0,MTQ,310.2172,0.00434,0,1,0.01085,North America
+Mauritania,['Arabic'],"[{'code': 'MRU', 'name': 'Mauritanian ouguiya', 'symbol': 'UM'}]",['Africa'],4927532.0,"['DZA', 'MLI', 'SEN', 'ESH']",1030700.0,MRT,4.78076,0.06113,4,1,0.15283,Africa
+Mauritius,"['English', 'French', 'Mauritian Creole']","[{'code': 'MUR', 'name': 'Mauritian rupee', 'symbol': '₨'}]",['Africa'],1240316.0,[],2040.0,MUS,607.99804,0.01539,0,3,0.03847,Africa
+Mayotte,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Africa'],320901.0,[],374.0,MYT,858.02406,0.00398,0,1,0.00995,Africa
+Mexico,['Spanish'],"[{'code': 'MXN', 'name': 'Mexican peso', 'symbol': '$'}]",['North America'],131231919.0,"['BLZ', 'GTM', 'USA']",1964375.0,MEX,66.80594,1.62806,3,1,4.07016,North America
+Micronesia,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],75817.0,[],702.0,FSM,108.00142,0.00094,0,1,0.00235,Oceania
+Moldova,['Romanian'],"[{'code': 'MDL', 'name': 'Moldovan leu', 'symbol': 'L'}]",['Europe'],2365600.0,"['ROU', 'UKR']",33846.0,MDA,69.89304,0.02935,2,1,0.07337,Europe
+Monaco,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],38857.0,['FRA'],2.02,MCO,19236.13861,0.00048,1,1,0.00121,Europe
+Mongolia,['Mongolian'],"[{'code': 'MNT', 'name': 'Mongolian tögrög', 'symbol': '₮'}]",['Asia'],3591120.0,"['CHN', 'RUS']",1564110.0,MNG,2.29595,0.04455,2,1,0.11138,Asia
+Montenegro,['Montenegrin'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],622902.0,"['ALB', 'BIH', 'HRV', 'UNK', 'SRB']",13812.0,MNE,45.09861,0.00773,5,1,0.01932,Europe
+Montserrat,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],4386.0,[],102.0,MSR,43.0,5e-05,0,1,0.00014,North America
+Morocco,"['Arabic', 'Standard Moroccan Tamazight']","[{'code': 'MAD', 'name': 'Moroccan dirham', 'symbol': 'د.م.'}]",['Africa'],37254695.0,"['DZA', 'ESH', 'ESP']",446550.0,MAR,83.42782,0.46218,3,2,1.15546,Africa
+Mozambique,['Portuguese'],"[{'code': 'MZN', 'name': 'Mozambican metical', 'symbol': 'MT'}]",['Africa'],34958973.0,"['MWI', 'ZAF', 'SWZ', 'TZA', 'ZMB', 'ZWE']",801590.0,MOZ,43.61204,0.4337,6,1,1.08425,Africa
+Myanmar,['Burmese'],"[{'code': 'MMK', 'name': 'Burmese kyat', 'symbol': 'Ks'}]",['Asia'],51375327.0,"['BGD', 'CHN', 'IND', 'LAO', 'THA']",676578.0,MMR,75.93408,0.63736,5,1,1.59341,Asia
+Namibia,"['Afrikaans', 'German', 'English', 'Herero', 'Hai‖om', 'Kwangali', 'Lozi', 'Ndonga', 'Tswana']","[{'code': 'NAD', 'name': 'Namibian dollar', 'symbol': '$'}, {'code': 'ZAR', 'name': 'South African rand', 'symbol': 'R'}]",['Africa'],3022401.0,"['AGO', 'BWA', 'ZAF', 'ZMB']",825615.0,NAM,3.66079,0.0375,4,9,0.09374,Africa
+Naoero,"['English', 'Nauruan']","[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}]",['Oceania'],11680.0,[],21.0,NRU,556.19048,0.00014,0,2,0.00036,Oceania
+Nepal,['Nepali'],"[{'code': 'NPR', 'name': 'Nepalese rupee', 'symbol': '₨'}]",['Asia'],30034040.0,"['CHN', 'IND']",147181.0,NPL,204.06194,0.3726,2,1,0.93151,Asia
+Netherlands,['Dutch'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],18192693.0,"['BEL', 'DEU']",41850.0,NLD,434.7119,0.2257,2,1,0.56425,Europe
+New Caledonia,['French'],"[{'code': 'XPF', 'name': 'CFP franc', 'symbol': '₣'}]",['Oceania'],264596.0,[],18575.0,NCL,14.24474,0.00328,0,1,0.00821,Oceania
+New Zealand,"['English', 'Maori', 'New Zealand Sign Language']","[{'code': 'NZD', 'name': 'New Zealand dollar', 'symbol': '$'}]",['Oceania'],4993923.0,[],270467.0,NZL,18.46408,0.06195,0,3,0.15489,Oceania
+Nicaragua,['Spanish'],"[{'code': 'NIO', 'name': 'Nicaraguan córdoba', 'symbol': 'C$'}]",['North America'],6874748.0,"['CRI', 'HND']",130373.0,NIC,52.73138,0.08529,2,1,0.21322,North America
+Niger,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],27522750.0,"['DZA', 'BEN', 'BFA', 'TCD', 'LBY', 'MLI', 'NGA']",1267000.0,NER,21.72277,0.34145,7,1,0.85362,Africa
+Nigeria,['English'],"[{'code': 'NGN', 'name': 'Nigerian naira', 'symbol': '₦'}]",['Africa'],223800000.0,"['BEN', 'CMR', 'TCD', 'NER']",923768.0,NGA,242.26862,2.77646,4,1,6.94116,Africa
+Niue,"['English', 'Niuean']","[{'code': 'NZD', 'name': 'New Zealand dollar', 'symbol': '$'}]",['Oceania'],1681.0,[],260.0,NIU,6.46538,2e-05,0,2,5e-05,Oceania
+Norfolk Island,"['English', 'Norfuk']","[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}]",['Oceania'],2188.0,[],36.0,NFK,60.77778,3e-05,0,2,7e-05,Oceania
+North Korea,['Korean'],"[{'code': 'KPW', 'name': 'North Korean won', 'symbol': '₩'}]",['Asia'],25950000.0,"['CHN', 'KOR', 'RUS']",120538.0,PRK,215.28481,0.32194,3,1,0.80484,Asia
+North Macedonia,['Macedonian'],"[{'code': 'MKD', 'name': 'Macedonian denar', 'symbol': 'den'}]",['Europe'],1836713.0,"['ALB', 'BGR', 'GRC', 'UNK', 'SRB']",25713.0,MKD,71.4313,0.02279,5,1,0.05697,Europe
+Northern Mariana Islands,"['Carolinian', 'Chamorro', 'English']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],46078.0,[],464.0,MNP,99.30603,0.00057,0,3,0.00143,Oceania
+Norway,"['Norwegian Nynorsk', 'Norwegian Bokmål', 'Northern Sami', 'Lule Sami', 'Southern Sami']","[{'code': 'NOK', 'name': 'Norwegian krone', 'symbol': 'kr'}]",['Europe'],5646598.0,"['FIN', 'SWE', 'RUS']",323802.0,NOR,17.43843,0.07005,3,5,0.17513,Europe
+Oman,['Arabic'],"[{'code': 'OMR', 'name': 'Omani rial', 'symbol': 'ر.ع.'}]",['Asia'],5454352.0,"['SAU', 'ARE', 'YEM']",309500.0,OMN,17.62311,0.06767,3,1,0.16917,Asia
+Pakistan,"['English', 'Urdu']","[{'code': 'PKR', 'name': 'Pakistani rupee', 'symbol': '₨'}]",['Asia'],241499431.0,"['AFG', 'CHN', 'IND', 'IRN']",881912.0,PAK,273.8362,2.99604,4,2,7.49011,Asia
+Palau,"['English', 'Palauan']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],16733.0,[],459.0,PLW,36.45534,0.00021,0,2,0.00052,Oceania
+Palestine,['Arabic'],"[{'code': 'EGP', 'name': 'Egyptian pound', 'symbol': 'ج.م'}, {'code': 'ILS', 'name': 'Israeli new shekel', 'symbol': '₪'}, {'code': 'JOD', 'name': 'Jordanian dinar', 'symbol': 'د.ا'}]",['Asia'],5557096.0,"['ISR', 'EGY', 'JOR']",6220.0,PSE,893.42379,0.06894,3,1,0.17235,Asia
+Panama,['Spanish'],"[{'code': 'PAB', 'name': 'Panamanian balboa', 'symbol': 'B/.'}, {'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],4064780.0,"['COL', 'CRI']",75417.0,PAN,53.8974,0.05043,2,1,0.12607,North America
+Papua New Guinea,"['English', 'Hiri Motu', 'Tok Pisin']","[{'code': 'PGK', 'name': 'Papua New Guinean kina', 'symbol': 'K'}]",['Oceania'],11781559.0,['IDN'],462840.0,PNG,25.45493,0.14616,1,3,0.36541,Oceania
+Paraguay,"['Guarani', 'Spanish']","[{'code': 'PYG', 'name': 'Paraguayan guaraní', 'symbol': '₲'}]",['South America'],6109644.0,"['ARG', 'BOL', 'BRA']",406752.0,PRY,15.02056,0.0758,3,2,0.18949,South America
+Peru,"['Aymara', 'Quechua', 'Spanish']","[{'code': 'PEN', 'name': 'Peruvian sol', 'symbol': 'S/'}]",['South America'],34157732.0,"['BOL', 'BRA', 'CHL', 'COL', 'ECU']",1285216.0,PER,26.57743,0.42376,5,3,1.0594,South America
+Philippines,"['English', 'Filipino']","[{'code': 'PHP', 'name': 'Philippine peso', 'symbol': '₱'}]",['Asia'],114849400.0,[],342353.0,PHL,335.4707,1.42482,0,2,3.56206,Asia
+Pitcairn Islands,['English'],"[{'code': 'NZD', 'name': 'New Zealand dollar', 'symbol': '$'}]",['Oceania'],35.0,[],47.0,PCN,0.74468,0.0,0,1,0.0,Oceania
+Poland,['Polish'],"[{'code': 'PLN', 'name': 'Polish złoty', 'symbol': 'zł'}]",['Europe'],37212000.0,"['BLR', 'CZE', 'DEU', 'LTU', 'RUS', 'SVK', 'UKR']",312679.0,POL,119.01023,0.46165,7,1,1.15413,Europe
+Portugal,['Portuguese'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],11424031.0,['ESP'],92090.0,PRT,124.05289,0.14173,1,1,0.35432,Europe
+Puerto Rico,"['English', 'Spanish']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],3175130.0,[],8870.0,PRI,357.9628,0.03939,0,2,0.09848,North America
+Qatar,['Arabic'],"[{'code': 'QAR', 'name': 'Qatari riyal', 'symbol': 'ر.ق'}]",['Asia'],3370611.0,['SAU'],11586.0,QAT,290.92103,0.04182,1,1,0.10454,Asia
+Romania,['Romanian'],"[{'code': 'RON', 'name': 'Romanian leu', 'symbol': 'lei'}]",['Europe'],19041322.0,"['BGR', 'HUN', 'MDA', 'SRB', 'UKR']",238391.0,ROU,79.87433,0.23623,5,1,0.59057,Europe
+Russia,['Russian'],"[{'code': 'RUB', 'name': 'Russian ruble', 'symbol': '₽'}]","['Europe', 'Asia']",146028325.0,"['AZE', 'BLR', 'CHN', 'EST', 'FIN', 'GEO', 'KAZ', 'PRK', 'LVA', 'LTU', 'MNG', 'NOR', 'POL', 'UKR']",17098242.0,RUS,8.54055,1.81163,14,1,4.52907,Europe
+Rwanda,"['English', 'French', 'Kinyarwanda']","[{'code': 'RWF', 'name': 'Rwandan franc', 'symbol': 'Fr'}]",['Africa'],14418145.0,"['BDI', 'COD', 'TZA', 'UGA']",26338.0,RWA,547.42748,0.17887,4,3,0.44718,Africa
+Réunion,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Africa'],840974.0,[],2511.0,REU,334.91597,0.01043,0,1,0.02608,Africa
+Saint Barthélemy,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['North America'],4255.0,[],21.0,BLM,202.61905,5e-05,0,1,0.00013,North America
+"Saint Helena, Ascension and Tristan da Cunha",['English'],"[{'code': 'GBP', 'name': 'British pound', 'symbol': '£'}, {'code': 'SHP', 'name': 'Saint Helena pound', 'symbol': '£'}]",['Africa'],53192.0,[],394.0,SHN,135.00508,0.00066,0,1,0.00165,Africa
+Saint Kitts and Nevis,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],54338.0,[],261.0,KNA,208.19157,0.00067,0,1,0.00169,North America
+Saint Lucia,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],184100.0,[],616.0,LCA,298.86364,0.00228,0,1,0.00571,North America
+Saint Martin,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['North America'],38659.0,['SXM'],53.0,MAF,729.41509,0.00048,1,1,0.0012,North America
+Saint Pierre and Miquelon,['French'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['North America'],5790.0,[],242.0,SPM,23.92562,7e-05,0,1,0.00018,North America
+Saint Vincent and the Grenadines,['English'],"[{'code': 'XCD', 'name': 'Eastern Caribbean dollar', 'symbol': '$'}]",['North America'],109296.0,[],389.0,VCT,280.96658,0.00136,0,1,0.00339,North America
+Samoa,"['English', 'Samoan']","[{'code': 'WST', 'name': 'Samoan tālā', 'symbol': 'T'}]",['Oceania'],205557.0,[],2842.0,WSM,72.32829,0.00255,0,2,0.00638,Oceania
+San Marino,['Italian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],33605.0,['ITA'],61.0,SMR,550.90164,0.00042,1,1,0.00104,Europe
+Saudi Arabia,['Arabic'],"[{'code': 'SAR', 'name': 'Saudi riyal', 'symbol': 'ر.س'}]",['Asia'],35325004.0,"['IRQ', 'JOR', 'KWT', 'OMN', 'QAT', 'ARE', 'YEM']",2149690.0,SAU,16.4326,0.43824,7,1,1.09561,Asia
+Senegal,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],19575061.0,"['GMB', 'GIN', 'GNB', 'MLI', 'MRT']",196722.0,SEN,99.50621,0.24285,5,1,0.60712,Africa
+Serbia,['Serbian'],"[{'code': 'RSD', 'name': 'Serbian dinar', 'symbol': 'дин.'}]",['Europe'],6532019.0,"['BIH', 'BGR', 'HRV', 'HUN', 'UNK', 'MKD', 'MNE', 'ROU']",88361.0,SRB,73.92423,0.08104,8,1,0.20259,Europe
+Seychelles,"['Seychellois Creole', 'English', 'French']","[{'code': 'SCR', 'name': 'Seychellois rupee', 'symbol': '₨'}]",['Africa'],123565.0,[],452.0,SYC,273.37389,0.00153,0,3,0.00383,Africa
+Sierra Leone,['English'],"[{'code': 'SLE', 'name': 'Sierra Leonean leone', 'symbol': 'Le'}]",['Africa'],8460512.0,"['GIN', 'LBR']",71740.0,SLE,117.93298,0.10496,2,1,0.2624,Africa
+Singapore,"['English', 'Chinese', 'Malay', 'Tamil']","[{'code': 'SGD', 'name': 'Singapore dollar', 'symbol': '$'}]",['Asia'],6208500.0,[],710.0,SGP,8744.3662,0.07702,0,4,0.19256,Asia
+Sint Maarten,"['English', 'French', 'Dutch']","[{'code': 'XCG', 'name': 'Caribbean guilder', 'symbol': 'Cg'}]",['North America'],58477.0,['MAF'],34.0,SXM,1719.91176,0.00073,1,3,0.00181,North America
+Slovakia,['Slovak'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],5401565.0,"['AUT', 'CZE', 'HUN', 'POL', 'UKR']",49037.0,SVK,110.15284,0.06701,5,1,0.16753,Europe
+Slovenia,['Slovenian'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],2138751.0,"['AUT', 'HRV', 'ITA', 'HUN']",20273.0,SVN,105.49751,0.02653,4,1,0.06633,Europe
+Solomon Islands,['English'],"[{'code': 'SBD', 'name': 'Solomon Islands dollar', 'symbol': '$'}]",['Oceania'],828857.0,[],28896.0,SLB,28.68414,0.01028,0,1,0.02571,Oceania
+Somalia,"['Arabic', 'Somali']","[{'code': 'SOS', 'name': 'Somali shilling', 'symbol': 'Sh'}]",['Africa'],20305907.0,"['DJI', 'ETH', 'KEN']",637657.0,SOM,31.84456,0.25192,3,2,0.62979,Africa
+South Africa,"['Afrikaans', 'English', 'Southern Ndebele', 'Northern Sotho', 'Sotho', 'Swazi', 'Tswana', 'Tsonga', 'Venda', 'Xhosa', 'Zulu']","[{'code': 'ZAR', 'name': 'South African rand', 'symbol': 'R'}]",['Africa'],63015904.0,"['BWA', 'LSO', 'MOZ', 'NAM', 'SWZ', 'ZWE']",1221037.0,ZAF,51.60851,0.78178,6,11,1.95444,Africa
+South Georgia,['English'],"[{'code': 'GBP', 'name': 'British pound', 'symbol': '£'}]",['Antarctica'],20.0,[],3903.0,SGS,0.00512,0.0,0,1,0.0,Antarctica
+South Korea,['Korean'],"[{'code': 'KRW', 'name': 'South Korean won', 'symbol': '₩'}]",['Asia'],51106229.0,['PRK'],100210.0,KOR,509.99131,0.63402,1,1,1.58506,Asia
+South Sudan,['English'],"[{'code': 'SSP', 'name': 'South Sudanese pound', 'symbol': '£'}]",['Africa'],12703714.0,"['CAF', 'COD', 'ETH', 'KEN', 'SDN', 'UGA']",619745.0,SSD,20.49829,0.1576,6,1,0.39401,Africa
+Spain,"['Spanish', 'Catalan', 'Basque', 'Galician', 'Aranese']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],49935642.0,"['AND', 'FRA', 'GIB', 'PRT', 'MAR']",505992.0,ESP,98.6886,0.6195,5,5,1.54876,Europe
+Sri Lanka,"['Sinhala', 'Tamil']","[{'code': 'LKR', 'name': 'Sri Lankan rupee', 'symbol': 'Rs'}]",['Asia'],21756000.0,[],65610.0,LKA,331.59579,0.26991,0,2,0.67476,Asia
+Sudan,"['Arabic', 'English']","[{'code': 'SDG', 'name': 'Sudanese pound', 'symbol': 'ج.س'}]",['Africa'],53282719.0,"['CAF', 'TCD', 'EGY', 'ERI', 'ETH', 'LBY', 'SSD']",1886068.0,SDN,28.25069,0.66103,7,2,1.65256,Africa
+Suriname,['Dutch'],"[{'code': 'SRD', 'name': 'Surinamese dollar', 'symbol': '$'}]",['South America'],616500.0,"['BRA', 'GUF', 'GUY']",163820.0,SUR,3.76328,0.00765,3,1,0.01912,South America
+Svalbard and Jan Mayen,['Norwegian'],"[{'code': 'NOK', 'name': 'Norwegian krone', 'symbol': 'kr'}]",['Europe'],2562.0,[],61399.0,SJM,0.04173,3e-05,0,1,8e-05,Europe
+Sweden,['Swedish'],"[{'code': 'SEK', 'name': 'Swedish krona', 'symbol': 'kr'}]",['Europe'],10623148.0,"['FIN', 'NOR']",450295.0,SWE,23.59153,0.13179,2,1,0.32948,Europe
+Switzerland,"['French', 'Swiss German', 'Italian', 'Romansh']","[{'code': 'CHF', 'name': 'Swiss franc', 'symbol': 'Fr'}]",['Europe'],9175991.0,"['AUT', 'FRA', 'ITA', 'LIE', 'DEU']",41284.0,CHE,222.26507,0.11384,5,4,0.28459,Europe
+Syria,['Arabic'],"[{'code': 'SYP', 'name': 'Syrian pound', 'symbol': '£'}]",['Asia'],26472497.0,"['IRQ', 'ISR', 'JOR', 'LBN', 'TUR']",185180.0,SYR,142.95549,0.32842,5,1,0.82105,Asia
+São Tomé and Príncipe,['Portuguese'],"[{'code': 'STN', 'name': 'São Tomé and Príncipe dobra', 'symbol': 'Db'}]",['Africa'],220372.0,[],964.0,STP,228.60166,0.00273,0,1,0.00683,Africa
+Taiwan,['Chinese'],"[{'code': 'TWD', 'name': 'New Taiwan dollar', 'symbol': '$'}]",['Asia'],23204000.0,[],36193.0,TWN,641.11845,0.28787,0,1,0.71967,Asia
+Tajikistan,"['Russian', 'Tajik']","[{'code': 'TJS', 'name': 'Tajikistani somoni', 'symbol': 'ЅМ'}]",['Asia'],10721000.0,"['AFG', 'CHN', 'KGZ', 'UZB']",143100.0,TJK,74.91964,0.133,4,2,0.33251,Asia
+Tanzania,"['English', 'Swahili']","[{'code': 'TZS', 'name': 'Tanzanian shilling', 'symbol': 'Sh'}]",['Africa'],70038850.0,"['BDI', 'COD', 'KEN', 'MWI', 'MOZ', 'RWA', 'UGA', 'ZMB']",945087.0,TZA,74.10836,0.8689,8,2,2.17226,Africa
+Thailand,['Thai'],"[{'code': 'THB', 'name': 'Thai baht', 'symbol': '฿'}]",['Asia'],70250751.0,"['MMR', 'KHM', 'LAO', 'MYS']",513120.0,THA,136.90901,0.87153,4,1,2.17883,Asia
+Timor-Leste,"['Portuguese', 'Tetum']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],1409452.0,['IDN'],14874.0,TLS,94.75945,0.01749,1,2,0.04371,Oceania
+Togo,['French'],"[{'code': 'XOF', 'name': 'West African CFA franc', 'symbol': 'Fr'}]",['Africa'],8095498.0,"['BEN', 'BFA', 'GHA']",56785.0,TGO,142.56402,0.10043,3,1,0.25108,Africa
+Tokelau,"['English', 'Samoan', 'Tokelauan']","[{'code': 'NZD', 'name': 'New Zealand dollar', 'symbol': '$'}]",['Oceania'],1411.0,[],12.0,TKL,117.58333,2e-05,0,3,4e-05,Oceania
+Tonga,"['English', 'Tongan']","[{'code': 'TOP', 'name': 'Tongan paʻanga', 'symbol': 'T$'}]",['Oceania'],100179.0,[],747.0,TON,134.10843,0.00124,0,2,0.00311,Oceania
+Trinidad and Tobago,['English'],"[{'code': 'TTD', 'name': 'Trinidad and Tobago dollar', 'symbol': '$'}]",['North America'],1512779.0,[],5130.0,TTO,294.88869,0.01877,0,1,0.04692,North America
+Tunisia,['Arabic'],"[{'code': 'TND', 'name': 'Tunisian dinar', 'symbol': 'د.ت'}]",['Africa'],11992843.0,"['DZA', 'LBY']",163610.0,TUN,73.30141,0.14878,2,1,0.37196,Africa
+Turkey,['Turkish'],"[{'code': 'TRY', 'name': 'Turkish lira', 'symbol': '₺'}]","['Europe', 'Asia']",86502286.0,"['ARM', 'AZE', 'BGR', 'GEO', 'GRC', 'IRN', 'IRQ', 'SYR']",783562.0,TUR,110.39622,1.07315,8,1,2.68287,Europe
+Turkmenistan,"['Russian', 'Turkmen']","[{'code': 'TMT', 'name': 'Turkmenistan manat', 'symbol': 'm'}]",['Asia'],7057841.0,"['AFG', 'IRN', 'KAZ', 'UZB']",488100.0,TKM,14.45983,0.08756,4,2,0.2189,Asia
+Turks and Caicos Islands,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],52299.0,[],948.0,TCA,55.16772,0.00065,0,1,0.00162,North America
+Tuvalu,"['English', 'Tuvaluan']","[{'code': 'AUD', 'name': 'Australian dollar', 'symbol': '$'}, {'code': 'TVD', 'name': 'Tuvaluan dollar', 'symbol': '$'}]",['Oceania'],10643.0,[],26.0,TUV,409.34615,0.00013,0,2,0.00033,Oceania
+Uganda,"['English', 'Swahili']","[{'code': 'UGX', 'name': 'Ugandan shilling', 'symbol': 'Sh'}]",['Africa'],45905417.0,"['COD', 'KEN', 'RWA', 'SSD', 'TZA']",241550.0,UGA,190.0452,0.5695,5,2,1.42376,Africa
+Ukraine,['Ukrainian'],"[{'code': 'UAH', 'name': 'Ukrainian hryvnia', 'symbol': '₴'}]",['Europe'],28500000.0,"['BLR', 'HUN', 'MDA', 'POL', 'ROU', 'RUS', 'SVK']",603500.0,UKR,47.22452,0.35357,7,1,0.88393,Europe
+United Arab Emirates,['Arabic'],"[{'code': 'AED', 'name': 'United Arab Emirates dirham', 'symbol': 'د.إ'}]",['Asia'],11027129.0,"['OMN', 'SAU']",83600.0,ARE,131.90346,0.1368,2,1,0.34201,Asia
+United Kingdom,['English'],"[{'code': 'GBP', 'name': 'British pound', 'symbol': '£'}]",['Europe'],66912637.0,['IRL'],242900.0,GBR,275.47401,0.83012,1,1,2.0753,Europe
+United States,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],342294771.0,"['CAN', 'MEX']",9372610.0,USA,36.52075,4.24651,2,1,10.61628,North America
+United States Minor Outlying Islands,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['Oceania'],300.0,[],34.2,UMI,8.77193,0.0,0,1,1e-05,Oceania
+United States Virgin Islands,['English'],"[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}]",['North America'],87146.0,[],347.0,VIR,251.14121,0.00108,0,1,0.0027,North America
+Uruguay,['Spanish'],"[{'code': 'UYU', 'name': 'Uruguayan peso', 'symbol': '$'}]",['South America'],3480601.0,"['ARG', 'BRA']",181034.0,URY,19.22623,0.04318,2,1,0.10795,South America
+Uzbekistan,"['Russian', 'Uzbek']","[{'code': 'UZS', 'name': 'Uzbekistani soʻm', 'symbol': ""so'm""}]",['Asia'],39047321.0,"['AFG', 'KAZ', 'KGZ', 'TJK', 'TKM']",447400.0,UZB,87.27609,0.48442,5,2,1.21105,Asia
+Vanuatu,"['Bislama', 'English', 'French']","[{'code': 'VUV', 'name': 'Vanuatu vatu', 'symbol': 'Vt'}]",['Oceania'],343320.0,[],12189.0,VUT,28.16638,0.00426,0,3,0.01065,Oceania
+Vatican City,"['Italian', 'Latin']","[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],882.0,['ITA'],0.44,VAT,2004.54545,1e-05,1,2,3e-05,Europe
+Venezuela,['Spanish'],"[{'code': 'VES', 'name': 'Venezuelan bolívar soberano', 'symbol': 'Bs.S.'}]",['South America'],28633711.0,"['BRA', 'COL', 'GUY']",916445.0,VEN,31.24433,0.35523,3,1,0.88808,South America
+Vietnam,['Vietnamese'],"[{'code': 'VND', 'name': 'Vietnamese đồng', 'symbol': '₫'}]",['Asia'],102300000.0,"['KHM', 'CHN', 'LAO']",331212.0,VNM,308.86562,1.26913,3,1,3.17284,Asia
+Wallis and Futuna,['French'],"[{'code': 'XPF', 'name': 'CFP franc', 'symbol': '₣'}]",['Oceania'],11151.0,[],142.0,WLF,78.52817,0.00014,0,1,0.00035,Oceania
+Western Sahara,"['Hassaniya Arabic', 'Spanish']","[{'code': 'DZD', 'name': 'Algerian dinar', 'symbol': 'د.ج'}, {'code': 'MAD', 'name': 'Moroccan dirham', 'symbol': 'د.م.'}, {'code': 'MRU', 'name': 'Mauritanian ouguiya', 'symbol': 'UM'}]",['Africa'],510713.0,"['DZA', 'MRT', 'MAR']",266000.0,ESH,1.91997,0.00634,3,2,0.01584,Africa
+Yemen,['Arabic'],"[{'code': 'YER', 'name': 'Yemeni rial', 'symbol': '﷼'}]",['Asia'],32684503.0,"['OMN', 'SAU']",527968.0,YEM,61.90622,0.40548,2,1,1.01371,Asia
+Zambia,['English'],"[{'code': 'ZMW', 'name': 'Zambian kwacha', 'symbol': 'ZK'}]",['Africa'],23003214.0,"['AGO', 'BWA', 'COD', 'MWI', 'MOZ', 'NAM', 'TZA', 'ZWE']",752612.0,ZMB,30.56451,0.28538,8,1,0.71345,Africa
+Zimbabwe,"['Barwe', 'English', 'Kalanga', 'Khoisan languages', 'Ndau', 'Northern Ndebele', 'Chichewa', 'Shona', 'Sotho', 'Tonga (Zambia)', 'Tswana', 'Tsonga', 'Venda', 'Xhosa', 'Zimbabwean Sign Language']","[{'code': 'USD', 'name': 'United States dollar', 'symbol': '$'}, {'code': 'ZWG', 'name': 'Zimbabwe Gold', 'symbol': 'ZiG'}]",['Africa'],16175966.0,"['BWA', 'MOZ', 'ZAF', 'ZMB']",390757.0,ZWE,41.39648,0.20068,4,15,0.5017,Africa
+Åland Islands,['Swedish'],"[{'code': 'EUR', 'name': 'Euro', 'symbol': '€'}]",['Europe'],30654.0,[],1580.0,ALA,19.40127,0.00038,0,1,0.00095,Europe
