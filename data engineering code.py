@@ -8,7 +8,7 @@ import seaborn as sns
 
 
 all_countries = []
-api_key = ""    #enter your api key here
+api_key = "rc_live_14389982f29e47e8be8ebdd8ac607794"    #enter your api key here
 headers = {"Authorization": "Bearer " + api_key} #how to get the info used ai for some
 URL = "https://api.restcountries.com/countries/v5"
 for i in range(3):
@@ -18,8 +18,8 @@ for i in range(3):
     all_countries.extend(result["data"]["objects"])
 print("Number of countries extracted:", len(all_countries))
 
-#with open("countries_raw.json", "w") as f:
-#    json.dump(all_countries, f)
+with open("countries_raw.json", "w") as f:
+    json.dump(all_countries, f)
 
 
 
@@ -30,8 +30,7 @@ for country in all_countries:
             for languagekey in languagedict:
                 if languagekey == 'name':
                     multiple_languages.append(languagedict[languagekey])
-        if len(multiple_languages) >= 3:
-            multiple_languages = [multiple_languages[0], multiple_languages[1], multiple_languages[2]]
+     
     country['languages'] = multiple_languages
     multiple_languages = []
 
@@ -76,7 +75,7 @@ df.loc[df["population"]<0,"population"] =np.nan
 df.loc[df["area.kilometers"]<0,"area.kilometers"] =np.nan
 print("---------------------------------------------")
 
-df = df.drop(108)#dropping isreal
+df = df[df["codes.alpha_3"] != "ISR"]  # removes israel
 col= ["names.common","languages","currencies","continents","population","borders","area.kilometers",'codes.alpha_3']#"names.common","languages","currencies","continents","population","borders","area.kilometers"
 column_names = list(df.columns)
 #print(column_names)
@@ -215,7 +214,7 @@ df_clean = df[
 ]
 
 df_clean.boxplot(column="gdp_per_capita", by="continents", figsize=(10, 6))
-plt.title("GDP per Capita Distribution by Continent (outliers removed)")
+plt.title("GDP per Capita Distribution by Continent")
 plt.suptitle("")
 plt.xlabel("Continent")
 plt.ylabel("GDP per Capita $")
@@ -242,4 +241,4 @@ print("cleaned rest countries data ")
 print(" ")
 print(CountriesDf)
 
-CountriesDf.to_csv("countries_clean2.csv", index=False)
+CountriesDf.to_csv("countries_clean2.csv", index=False) 
