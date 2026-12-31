@@ -8,7 +8,7 @@ import seaborn as sns
 
 
 all_countries = []
-api_key = "rc_live_14389982f29e47e8be8ebdd8ac607794"    #enter your api key here
+api_key = ""    #enter your api key here
 headers = {"Authorization": "Bearer " + api_key} #how to get the info used ai for some
 URL = "https://api.restcountries.com/countries/v5"
 for i in range(3):
